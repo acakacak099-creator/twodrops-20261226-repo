@@ -1,0 +1,1 @@
+Build fresh commit local no upload/submit. Two Drops Left bounty: write one hilariously polite, passive-aggressive line (max 180 characters) taped to the shared coffee machine after someone left two drops in the pot. Verify FREE and OPEN in the kit first, original line, README with 3 linked badges, LICENSE, test, commit locally.
